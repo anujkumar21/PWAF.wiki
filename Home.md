@@ -25,7 +25,7 @@ Page Object Model (POM) is used to  make the code more readable, maintainable, a
 
 >nosetests -s -v --nologcapture  -a group=<group-name> <test-script.py>
 
->e.g: `nosetests -s -v --nologcapture group=smoke all_tests.py`
+>e.g: `nosetests -s -v --nologcapture -a group=smoke all_tests.py`
 
 **Get Test-reports:**
 
@@ -38,7 +38,15 @@ Page Object Model (POM) is used to  make the code more readable, maintainable, a
 
 e.g: self.driver = webdriver.Firefox(executable_path="geckodriver path") # in case of Firefox browser.
 
-| Contents         |                                 | Status |
+## _Execution:_
+![Execution](https://github.com/anujkumar21/PWAF/blob/master/execution.gif)
+
+
+***
+
+## _Coverage Plan:_
+
+| Contents                  |                                 | Status |
 |---------------------------|---------------------------------|--------|
 |                           |                                 |        |
 | Framework level           | Page Object Model               | Done   |
@@ -54,7 +62,7 @@ e.g: self.driver = webdriver.Firefox(executable_path="geckodriver path") # in ca
 |                           | Disappearing Elements           | Done   |
 |                           | Drag and Drop                   | Done   |
 |                           | Dropdown                        | Done   |
-|                           | Dynamic Content                 | Done   |
+|                           | Dynamic Content                 |        |
 |                           | Dynamic Controls                | Done   |
 |                           | Dynamic Loading                 | Done   |
 |                           | File Download                   | Done   |
@@ -64,7 +72,7 @@ e.g: self.driver = webdriver.Firefox(executable_path="geckodriver path") # in ca
 |                           | Horizontal Slider               |        |
 |                           | Hovers                          | Done   |
 |                           | Infinite Scroll                 |        |
-|                           | JQuery UI Menus                 | Done   |
+|                           | JQuery UI Menus                 |        |
 |                           | JavaScript Alerts               |        |
 |                           | Key Presses                     |        |
 |                           | Large & Deep DOM                |        |
@@ -73,3 +81,8 @@ e.g: self.driver = webdriver.Firefox(executable_path="geckodriver path") # in ca
 |                           | Notification Messages           |        |
 |                           | Redirect Link                   |        |
 |                           | Shifting Content                |        |
+
+
+
+
+
